@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="280" viewBox="0 0 440 280" fill="none" role="img" aria-label="Security shield portal with key">
+  
+  <line x1="50" y1="258" x2="390" y2="258" stroke="#D4D4E0" stroke-width="2" stroke-linecap="round" />
+
+  
+  <path d="M102 258 C82 222 66 184 74 156 C94 166 108 206 112 258 Z" fill="#E4E4EC" />
+  <path d="M332 258 C340 202 366 154 394 142 C396 178 374 228 344 258 Z" fill="#E93F3F" />
+  <path d="M338 254 Q364 202 386 156" stroke="#FCA5A5" stroke-width="1.5" stroke-linecap="round" fill="none" />
+  <path d="M342 258 C362 228 390 206 412 206 C404 228 380 248 350 258 Z" fill="#C92A2A" />
+
+  
+  <path d="M188 128 A82 82 0 0 1 352 128 V258 H188 Z" fill="#FFFFFF" stroke="#2F2E41" stroke-width="3" />
+  <path d="M198 130 A72 72 0 0 1 342 130 V256.5 H198 Z" fill="#F4F4F8" />
+
+  
+  <path d="M270 76 L296 86 V108 C296 125 285 137 270 143 C255 137 244 125 244 108 V86 L270 76 Z" fill="#E93F3F" />
+  <circle cx="270" cy="105" r="4" fill="#FFFFFF" />
+  <path d="M267.5 108 H272.5 L273.6 119 H266.4 Z" fill="#FFFFFF" />
+
+  
+  <rect x="246" y="156" width="48" height="24" rx="6" fill="#2F2E41" />
+  <path d="M263 164 L258 168 L263 172" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M277 164 L282 168 L277 172" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M272 162 L268 174" stroke="#E93F3F" stroke-width="2" stroke-linecap="round" />
+
+  <rect x="224" y="192" width="92" height="12" rx="6" fill="#FFFFFF" stroke="#D4D4E0" stroke-width="1.5" />
+  <rect x="224" y="212" width="92" height="12" rx="6" fill="#FFFFFF" stroke="#D4D4E0" stroke-width="1.5" />
+  <rect x="242" y="232" width="56" height="14" rx="7" fill="#E93F3F" />
+
+  
+  <rect x="104" y="238" width="7" height="13" fill="#9B6B6B" />
+  <path d="M102 250 H113 V258 H94 C94 254 98 252 102 250 Z" fill="#2F2E41" />
+  <rect x="142" y="238" width="7" height="13" fill="#9B6B6B" />
+  <path d="M140 250 H151 C155 252 159 254 159 258 H140 V250 Z" fill="#2F2E41" />
+
+  
+  <path d="M110 164 H144 L152 204 L149 242 H137 L129 196 L117 242 H103 L105 202 Z" fill="#2F2E41" />
+
+  
+  <path d="M120 114 H134 L131 164 H119 Z" fill="#FFFFFF" />
+  <path d="M109 116 C113 112 119 112 122 114 L121 166 L104 164 L107 124 Z" fill="#E93F3F" />
+  <path d="M133 114 C137 112 142 113 145 117 L147 165 L129 166 Z" fill="#E93F3F" />
+
+  
+  <path d="M110 117 L90 138 C88 140 88 143 90 145 L106 156 L110 149 L99 140 L114 125 Z" fill="#E93F3F" />
+  <circle cx="109" cy="153" r="4.5" fill="#9B6B6B" />
+
+  
+  <path d="M142 116 L160 124 L174 108 L180 113 L164 132 C162 134 159 135 156 133 L139 124 Z" fill="#E93F3F" />
+  <circle cx="178" cy="109" r="5" fill="#9B6B6B" />
+
+  
+  <circle cx="182" cy="106" r="10" stroke="#2F2E41" stroke-width="3.5" fill="none" />
+  <path d="M190 100 L214 82" stroke="#2F2E41" stroke-width="4" stroke-linecap="round" />
+  <path d="M206 88 L211 93 M212 83.5 L217 88.5" stroke="#E93F3F" stroke-width="3.5" stroke-linecap="round" />
+
+  
+  <rect x="122" y="102" width="9" height="14" rx="4" fill="#9B6B6B" />
+  <circle cx="128" cy="92" r="12" fill="#9B6B6B" />
+  <path d="M115 88 C100 82 91 96 97 110 C101 118 112 116 117 108 Z" fill="#2F2E41" />
+  <path d="M116 92 C115 80 126 75 136 79 C141 81 143 86 142 90 C137 88 131 88 127 91 C124 87 119 88 116 92 Z" fill="#2F2E41" />
+  <path d="M117 82 Q119 90 116 97" stroke="#E93F3F" stroke-width="2.5" stroke-linecap="round" fill="none" />
+
+  
+  <path d="M74 258 C66 246 56 242 50 245 C54 253 64 257 74 258 Z" fill="#E93F3F" />
+  <path d="M76 258 C78 244 88 238 94 242 C91 250 83 256 76 258 Z" fill="#C92A2A" />
+
+  
+  <path d="M164 56 L166 61 L171 63 L166 65 L164 70 L162 65 L157 63 L162 61 Z" fill="#E93F3F" />
+  <path d="M372 78 L374 83 L379 85 L374 87 L372 92 L370 87 L365 85 L370 83 Z" fill="#E93F3F" />
+  <path d="M82 128 L83.5 131.5 L87 133 L83.5 134.5 L82 138 L80.5 134.5 L77 133 L80.5 131.5 Z" fill="#E93F3F" />
+  <circle cx="182" cy="50" r="2.2" fill="#D4D4E0" />
+  <circle cx="362" cy="68" r="2.2" fill="#E93F3F" />
+</svg>
