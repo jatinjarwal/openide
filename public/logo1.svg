@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" role="img" aria-label="OpenIDE Fourier Logo">
+  <defs>
+    <linearGradient id="lameRim3" x1="32" y1="4" x2="32" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#3F3F46" stop-opacity="0.45" />
+    </linearGradient>
+  </defs>
+
+  <path d="M60 32L59.52 46.24L58.06 51.8L55.55 55.55L51.8 58.06L46.24 59.52L32 60L17.76 59.52L12.2 58.06L8.45 55.55L5.94 51.8L4.48 46.24L4 32L4.48 17.76L5.94 12.2L8.45 8.45L12.2 5.94L17.76 4.48L32 4L46.24 4.48L51.8 5.94L55.55 8.45L58.06 12.2L59.52 17.76Z" fill="#18181B" stroke="url(#lameRim3)" stroke-width="1.5" />
+
+  
+  <path d="M36.25 43.13L33.54 47.41L32 51.5L30.46 47.41L27.75 43.13L24.57 39.43L20.87 36.25L16.59 33.54L12.5 32L16.59 30.46L20.87 27.75L24.57 24.57L27.75 20.87L30.46 16.59L32 12.5L33.54 16.59L36.25 20.87" stroke="#E4E4E7" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+
+  
+  <path d="M39.96 25.05L43.52 28.05L47.55 30.58L51.5 32L47.55 33.42L43.52 35.95L39.96 38.95" stroke="#E93F3F" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
